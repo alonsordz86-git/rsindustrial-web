@@ -1,0 +1,327 @@
+﻿<!doctype html>
+<html lang="es-MX">
+<head>
+  <!-- Meta base -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="RS Servicios Industriales - Soluciones de ingeniería eléctrica y mantenimiento industrial." />
+  <title>RS Servicios Industriales | Ingeniería y Mantenimiento</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWix+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkR4j8yYB4S6hSf8uH8t2SL3A3C4mM6v8xVg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- AOS: animaciones al hacer scroll -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+  <!-- Estilos del proyecto -->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body id="page-top">
+  <!-- Fondo decorativo dinámico -->
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+  <!-- Barra de navegación -->
+  <header id="header" class="sticky-top">
+    <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-light rs-navbar">
+      <div class="container">
+        <!-- Logotipo textual temporal: reemplazar por archivo oficial cuando esté disponible -->
+        <a id="brandLogo" class="navbar-brand d-flex align-items-center gap-2" href="#page-top" aria-label="RS Servicios Industriales inicio">
+          <span class="brand-mark" aria-hidden="true">RS</span>
+          <span class="brand-text">
+            <strong>RS Servicios</strong>
+            <small>Industriales</small>
+          </span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0" id="mainNavLinks">
+            <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+            <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          </ul>
+          <a href="#contacto" class="btn btn-rs ms-lg-3" id="btnQuote">Solicitar cotización</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="hero-section section-space">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6" data-aos="fade-right" data-aos-duration="900">
+            <span class="section-kicker">Ingeniería eléctrica industrial</span>
+            <h1 class="hero-title mt-3">Soluciones técnicas confiables para operación segura y continua</h1>
+            <p class="hero-subtitle mt-3">
+              Ejecutamos mantenimiento especializado, análisis energético e integración de sistemas con enfoque en calidad,
+              seguridad industrial y continuidad operativa.
+            </p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a href="#servicios" class="btn btn-rs btn-lg">Ver servicios</a>
+              <a href="#proyectos" class="btn btn-outline-rs btn-lg">Casos y experiencia</a>
+            </div>
+            <div class="hero-badges mt-4">
+              <span><i class="fa-solid fa-bolt"></i> Alta y baja tensión</span>
+              <span><i class="fa-solid fa-shield"></i> Seguridad operativa</span>
+              <span><i class="fa-solid fa-screwdriver-wrench"></i> Mantenimiento integral</span>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-duration="900" data-aos-delay="120">
+            <div class="hero-visual-card" id="heroVisual">
+              <img src="assets/img/hero-industrial.svg" class="img-fluid" alt="Ilustración de entorno industrial" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOQUE DE CIFRAS -->
+    <section id="indicadores" class="stats-section pb-5">
+      <div class="container">
+        <div class="row g-3">
+          <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="50">
+            <article class="stat-card" id="statSafety">
+              <p class="stat-value" data-counter="98">0</p>
+              <p class="stat-label">Cumplimiento en seguridad</p>
+            </article>
+          </div>
+          <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="120">
+            <article class="stat-card" id="statMaintenance">
+              <p class="stat-value" data-counter="250">0</p>
+              <p class="stat-label">Intervenciones técnicas</p>
+            </article>
+          </div>
+          <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="190">
+            <article class="stat-card" id="statEnergy">
+              <p class="stat-value" data-counter="120">0</p>
+              <p class="stat-label">Análisis energéticos</p>
+            </article>
+          </div>
+          <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="260">
+            <article class="stat-card" id="statResponse">
+              <p class="stat-value" data-counter="24">0</p>
+              <p class="stat-label">Atención técnica (horas)</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section id="nosotros" class="about-section section-space">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6" data-aos="fade-up" data-aos-duration="800">
+            <span class="section-kicker">Quiénes somos</span>
+            <h2 class="section-title mt-2">Estructura técnica, visión industrial y ejecución responsable</h2>
+            <p class="section-text mt-3">
+              En RS Servicios Industriales generamos valor con soluciones de ingeniería orientadas a resultados sostenibles.
+              Trabajamos bajo estándares estrictos de calidad y seguridad para garantizar continuidad operativa.
+            </p>
+            <ul class="feature-list mt-4" id="coreValues">
+              <li><i class="fa-solid fa-circle-check"></i> Honestidad en cada decisión técnica</li>
+              <li><i class="fa-solid fa-circle-check"></i> Confianza basada en evidencia y resultados</li>
+              <li><i class="fa-solid fa-circle-check"></i> Calidad como criterio de ejecución</li>
+            </ul>
+          </div>
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="120">
+            <div class="about-card-grid" id="aboutCards">
+              <article class="about-mini-card">
+                <i class="fa-solid fa-industry"></i>
+                <h3>Infraestructura</h3>
+                <p>Capacidad operativa para entornos industriales exigentes.</p>
+              </article>
+              <article class="about-mini-card">
+                <i class="fa-solid fa-user-helmet-safety"></i>
+                <h3>Equipo técnico</h3>
+                <p>Personal especializado con cultura de seguridad y orden.</p>
+              </article>
+              <article class="about-mini-card">
+                <i class="fa-solid fa-wave-square"></i>
+                <h3>Diagnóstico</h3>
+                <p>Evaluación objetiva para decisiones con menor riesgo.</p>
+              </article>
+              <article class="about-mini-card">
+                <i class="fa-solid fa-diagram-project"></i>
+                <h3>Integración</h3>
+                <p>Soluciones coordinadas entre mantenimiento y control.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS (SLIDER INFORMATIVO) -->
+    <section id="servicios" class="services-section section-space">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-4">
+          <div>
+            <span class="section-kicker">Capacidades técnicas</span>
+            <h2 class="section-title mt-2 mb-0">Servicios especializados</h2>
+          </div>
+          <p class="section-text short mb-0">Explora nuestras líneas de trabajo con el slider informativo.</p>
+        </div>
+
+        <div id="servicesCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5200">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#servicesCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Servicio 1"></button>
+            <button type="button" data-bs-target="#servicesCarousel" data-bs-slide-to="1" aria-label="Servicio 2"></button>
+            <button type="button" data-bs-target="#servicesCarousel" data-bs-slide-to="2" aria-label="Servicio 3"></button>
+          </div>
+
+          <div class="carousel-inner" id="servicesSlides">
+            <div class="carousel-item active">
+              <article class="service-slide">
+                <div class="service-media">
+                  <img src="assets/img/service-substation.svg" alt="Mantenimiento de subestaciones" class="img-fluid" />
+                </div>
+                <div class="service-content">
+                  <h3>Mantenimiento de subestaciones</h3>
+                  <p>Inspección, diagnóstico y mantenimiento integral para elevar confiabilidad y reducir riesgos de falla.</p>
+                  <ul>
+                    <li>Pruebas funcionales y revisión de componentes</li>
+                    <li>Planes preventivos y correctivos</li>
+                    <li>Trazabilidad de condiciones críticas</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+
+            <div class="carousel-item">
+              <article class="service-slide">
+                <div class="service-media">
+                  <img src="assets/img/service-thermo.svg" alt="Inspección termográfica" class="img-fluid" />
+                </div>
+                <div class="service-content">
+                  <h3>Termografía y análisis energético</h3>
+                  <p>Detectamos puntos calientes y sobrecargas para anticipar incidencias e implementar mejoras operativas.</p>
+                  <ul>
+                    <li>Levantamiento térmico especializado</li>
+                    <li>Evaluación de capacidad energética</li>
+                    <li>Reportes claros para toma de decisiones</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+
+            <div class="carousel-item">
+              <article class="service-slide">
+                <div class="service-media">
+                  <img src="assets/img/service-control.svg" alt="Sistemas de control industrial" class="img-fluid" />
+                </div>
+                <div class="service-content">
+                  <h3>Sistemas de control industrial</h3>
+                  <p>Implementación y mantenimiento de soluciones de control para procesos más estables, seguros y medibles.</p>
+                  <ul>
+                    <li>Integración de control y monitoreo</li>
+                    <li>Ajuste técnico en campo</li>
+                    <li>Soporte técnico de continuidad</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <button class="carousel-control-prev" type="button" data-bs-target="#servicesCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#servicesCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="projects-section section-space">
+      <div class="container">
+        <span class="section-kicker">Experiencia aplicada</span>
+        <h2 class="section-title mt-2">Escenarios de intervención</h2>
+        <div class="row g-4 mt-1">
+          <div class="col-md-6 col-xl-3" data-aos="fade-up" data-aos-delay="50">
+            <article class="project-card" id="projectCard1">
+              <i class="fa-solid fa-bolt"></i>
+              <h3>Alta y baja tensión</h3>
+              <p>Trabajos eléctricos planificados con enfoque en seguridad del sistema y del personal.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3" data-aos="fade-up" data-aos-delay="120">
+            <article class="project-card" id="projectCard2">
+              <i class="fa-solid fa-gears"></i>
+              <h3>Preventivo y correctivo</h3>
+              <p>Mantenimiento integral para minimizar paros no programados y extender vida útil de activos.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3" data-aos="fade-up" data-aos-delay="190">
+            <article class="project-card" id="projectCard3">
+              <i class="fa-solid fa-chart-line"></i>
+              <h3>Diagnóstico energético</h3>
+              <p>Evaluación técnica para identificar sobreconsumos y mejorar eficiencia en operación.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3" data-aos="fade-up" data-aos-delay="260">
+            <article class="project-card" id="projectCard4">
+              <i class="fa-solid fa-city"></i>
+              <h3>Construcción industrial</h3>
+              <p>Ejecución de obra técnica con coordinación de estándares, tiempos y seguridad.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="contacto" class="cta-section section-space">
+      <div class="container">
+        <div class="cta-box" data-aos="zoom-in-up">
+          <div>
+            <span class="section-kicker">Contacto directo</span>
+            <h2 class="section-title mt-2 mb-2">¿Buscas soporte técnico industrial confiable?</h2>
+            <p class="section-text mb-0">Coordinamos una propuesta técnica acorde a tu operación y criticidad.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-rs btn-lg" href="mailto:sebastian.leon@rsindustrial.com.mx">
+              <i class="fa-solid fa-envelope"></i> Enviar correo
+            </a>
+            <a class="btn btn-outline-rs btn-lg" href="tel:+524791518851">
+              <i class="fa-solid fa-phone"></i> Llamar ahora
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer" class="footer-section py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0">© <span id="currentYear"></span> RS Servicios Industriales. Todos los derechos reservados.</p>
+      <p class="mb-0 small">Diseño web orientado a identidad de marca y experiencia moderna.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <!-- Script del proyecto -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

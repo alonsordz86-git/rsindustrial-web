@@ -1,0 +1,12 @@
+﻿<svg width="700" height="500" viewBox="0 0 700 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="700" height="500" rx="26" fill="#FFF7EA"/>
+  <rect x="70" y="120" width="560" height="300" rx="20" fill="#4D4D4D"/>
+  <rect x="100" y="155" width="130" height="230" rx="10" fill="#666666"/>
+  <rect x="250" y="155" width="200" height="230" rx="10" fill="#F7931E"/>
+  <rect x="470" y="155" width="130" height="230" rx="10" fill="#FBB03B"/>
+  <circle cx="165" cy="210" r="20" fill="#FFE3B2"/>
+  <circle cx="350" cy="210" r="20" fill="#FFE3B2"/>
+  <circle cx="535" cy="210" r="20" fill="#FFE3B2"/>
+  <path d="M350 80L370 125H330L350 80Z" fill="#F7931E"/>
+  <text x="185" y="455" fill="#4D4D4D" font-size="28" font-family="Segoe UI, Arial" font-weight="700">Mantenimiento de Subestaciones</text>
+</svg>
