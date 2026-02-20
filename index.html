@@ -11,13 +11,16 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
 
   <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWix+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkR4j8yYB4S6hSf8uH8t2SL3A3C4mM6v8xVg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
   <!-- AOS: animaciones al hacer scroll -->
   <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
 
   <!-- Estilos del proyecto -->
   <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" type="image/png" sizes="256x256" href="assets/img/rs-favicon-isotipo.png" />
+  <link rel="shortcut icon" href="assets/img/rs-favicon-isotipo.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png" />
 </head>
 <body id="page-top">
   <!-- Fondo decorativo dinámico -->
@@ -27,14 +30,10 @@
   <!-- Barra de navegación -->
   <header id="header" class="sticky-top">
     <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-light rs-navbar">
-      <div class="container">
-        <!-- Logotipo textual temporal: reemplazar por archivo oficial cuando esté disponible -->
-        <a id="brandLogo" class="navbar-brand d-flex align-items-center gap-2" href="#page-top" aria-label="RS Servicios Industriales inicio">
-          <span class="brand-mark" aria-hidden="true">RS</span>
-          <span class="brand-text">
-            <strong>RS Servicios</strong>
-            <small>Industriales</small>
-          </span>
+      <div class="container-fluid layout-wide">
+        <!-- Logotipo -->
+        <a id="brandLogo" class="navbar-brand d-flex align-items-center" href="#page-top" aria-label="RS Servicios Industriales inicio">
+          <img src="assets/img/logo-oficial-rs.png" alt="Logotipo RS Servicios Industriales" class="brand-logo" />
         </a>
 
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Abrir menú">
@@ -56,40 +55,75 @@
   </header>
 
   <main>
-    <!-- HERO -->
-    <section id="inicio" class="hero-section section-space">
-      <div class="container">
-        <div class="row align-items-center g-4">
-          <div class="col-lg-6" data-aos="fade-right" data-aos-duration="900">
-            <span class="section-kicker">Ingeniería eléctrica industrial</span>
-            <h1 class="hero-title mt-3">Soluciones técnicas confiables para operación segura y continua</h1>
-            <p class="hero-subtitle mt-3">
-              Ejecutamos mantenimiento especializado, análisis energético e integración de sistemas con enfoque en calidad,
-              seguridad industrial y continuidad operativa.
-            </p>
-            <div class="d-flex flex-wrap gap-3 mt-4">
-              <a href="#servicios" class="btn btn-rs btn-lg">Ver servicios</a>
-              <a href="#proyectos" class="btn btn-outline-rs btn-lg">Casos y experiencia</a>
-            </div>
-            <div class="hero-badges mt-4">
-              <span><i class="fa-solid fa-bolt"></i> Alta y baja tensión</span>
-              <span><i class="fa-solid fa-shield"></i> Seguridad operativa</span>
-              <span><i class="fa-solid fa-screwdriver-wrench"></i> Mantenimiento integral</span>
+    <!-- HERO FULL COVER CON SLIDER -->
+    <section id="inicio" class="hero-cover-section">
+      <div id="heroCoverCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="6200" data-bs-pause="false">
+        <div class="carousel-indicators hero-indicators">
+          <button type="button" data-bs-target="#heroCoverCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#heroCoverCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#heroCoverCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="hero-slide hero-slide-1">
+              <div class="hero-overlay"></div>
+              <div class="container-fluid layout-wide hero-content-wrap">
+                <div class="hero-content" data-aos="fade-up" data-aos-duration="900">
+                  <img src="assets/img/logo-oficial-rs.png" alt="RS Servicios Industriales" class="hero-logo" />
+                  <span class="section-kicker hero-kicker">Ingeniería eléctrica industrial</span>
+                  <h1 class="hero-title">Soluciones técnicas confiables para operación segura y continua</h1>
+                  <p class="hero-subtitle">Mantenimiento especializado, análisis energético e integración de sistemas con enfoque en calidad y seguridad industrial.</p>
+                  <div class="d-flex flex-wrap gap-3 mt-4">
+                    <a href="#servicios" class="btn btn-rs btn-lg">Ver servicios</a>
+                    <a href="#proyectos" class="btn btn-outline-rs btn-lg hero-outline">Casos y experiencia</a>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
 
-          <div class="col-lg-6" data-aos="fade-left" data-aos-duration="900" data-aos-delay="120">
-            <div class="hero-visual-card" id="heroVisual">
-              <img src="assets/img/hero-industrial.svg" class="img-fluid" alt="Ilustración de entorno industrial" />
+          <div class="carousel-item">
+            <div class="hero-slide hero-slide-2">
+              <div class="hero-overlay"></div>
+              <div class="container-fluid layout-wide hero-content-wrap">
+                <div class="hero-content">
+                  <span class="section-kicker hero-kicker">Continuidad operativa</span>
+                  <h2 class="hero-title">Intervenciones eléctricas en alta y baja tensión con control y trazabilidad</h2>
+                  <p class="hero-subtitle">Protocolos técnicos, planes preventivos y respuesta correctiva para minimizar riesgos y paros no programados.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="hero-slide hero-slide-3">
+              <div class="hero-overlay"></div>
+              <div class="container-fluid layout-wide hero-content-wrap">
+                <div class="hero-content">
+                  <span class="section-kicker hero-kicker">Diagnóstico especializado</span>
+                  <h2 class="hero-title">Termografía, capacidad energética y mantenimiento integral</h2>
+                  <p class="hero-subtitle">Datos técnicos claros para priorizar acciones, optimizar recursos y proteger activos críticos.</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCoverCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCoverCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
       </div>
     </section>
 
     <!-- BLOQUE DE CIFRAS -->
-    <section id="indicadores" class="stats-section pb-5">
-      <div class="container">
+    <section id="indicadores" class="stats-section section-space pt-4">
+      <div class="container-fluid layout-wide">
         <div class="row g-3">
           <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="50">
             <article class="stat-card" id="statSafety">
@@ -121,7 +155,7 @@
 
     <!-- NOSOTROS -->
     <section id="nosotros" class="about-section section-space">
-      <div class="container">
+      <div class="container-fluid layout-wide">
         <div class="row g-4 align-items-center">
           <div class="col-lg-6" data-aos="fade-up" data-aos-duration="800">
             <span class="section-kicker">Quiénes somos</span>
@@ -166,7 +200,7 @@
 
     <!-- SERVICIOS (SLIDER INFORMATIVO) -->
     <section id="servicios" class="services-section section-space">
-      <div class="container">
+      <div class="container-fluid layout-wide">
         <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-4">
           <div>
             <span class="section-kicker">Capacidades técnicas</span>
@@ -249,7 +283,7 @@
 
     <!-- PROYECTOS -->
     <section id="proyectos" class="projects-section section-space">
-      <div class="container">
+      <div class="container-fluid layout-wide">
         <span class="section-kicker">Experiencia aplicada</span>
         <h2 class="section-title mt-2">Escenarios de intervención</h2>
         <div class="row g-4 mt-1">
@@ -285,14 +319,14 @@
       </div>
     </section>
 
-    <!-- CTA -->
+    <!-- CONTACTO -->
     <section id="contacto" class="cta-section section-space">
-      <div class="container">
-        <div class="cta-box" data-aos="zoom-in-up">
+      <div class="container-fluid layout-wide">
+        <div class="cta-box mb-4" data-aos="zoom-in-up">
           <div>
             <span class="section-kicker">Contacto directo</span>
-            <h2 class="section-title mt-2 mb-2">¿Buscas soporte técnico industrial confiable?</h2>
-            <p class="section-text mb-0">Coordinamos una propuesta técnica acorde a tu operación y criticidad.</p>
+            <h2 class="section-title mt-2 mb-2">Cuéntanos tu necesidad y te contactamos</h2>
+            <p class="section-text mb-0">Comparte los datos de tu proyecto y preparamos una propuesta técnica.</p>
           </div>
           <div class="cta-actions">
             <a class="btn btn-rs btn-lg" href="mailto:sebastian.leon@rsindustrial.com.mx">
@@ -303,17 +337,85 @@
             </a>
           </div>
         </div>
+
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-6" data-aos="fade-up">
+            <article class="contact-form-card h-100" id="contactFormCard">
+              <h3 class="contact-card-title">Formulario de contacto</h3>
+              <p class="contact-card-text">Te responderemos a la brevedad con atención personalizada.</p>
+
+              <form id="contactForm" class="contact-form" action="#" method="post">
+                <div class="row g-4">
+                  <div class="col-md-6">
+                    <label for="nombre" class="line-label">Nombre</label>
+                    <input id="nombre" name="nombre" type="text" class="line-input" placeholder="Tu nombre completo" required />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="empresa" class="line-label">Empresa</label>
+                    <input id="empresa" name="empresa" type="text" class="line-input" placeholder="Nombre de tu empresa" />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="email" class="line-label">Correo</label>
+                    <input id="email" name="email" type="email" class="line-input" placeholder="correo@empresa.com" required />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="telefono" class="line-label">Teléfono</label>
+                    <input id="telefono" name="telefono" type="tel" class="line-input" placeholder="+52 000 000 0000" required />
+                  </div>
+                  <div class="col-12">
+                    <label for="asunto" class="line-label">Asunto</label>
+                    <input id="asunto" name="asunto" type="text" class="line-input" placeholder="Servicio de interés" required />
+                  </div>
+                  <div class="col-12">
+                    <label for="mensaje" class="line-label">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" class="line-input line-textarea" placeholder="Describe brevemente tu requerimiento..." required></textarea>
+                  </div>
+                </div>
+
+                <div class="mt-4 d-flex flex-wrap gap-2">
+                  <button type="submit" class="btn btn-rs btn-lg" id="submitContactForm">
+                    <i class="fa-solid fa-paper-plane"></i> Enviar mensaje
+                  </button>
+                </div>
+              </form>
+            </article>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="120">
+            <article class="map-card h-100" id="mapCard">
+              <h3 class="contact-card-title">Ubicación</h3>
+              <p class="contact-card-text">Valle del Sahuaral 1410, Miravalle, 85090, Cd. Obregón, Sonora.</p>
+              <div class="map-embed-wrap">
+                <iframe
+                  id="companyMap"
+                  title="Mapa de RS Servicios Industriales"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  src="https://www.google.com/maps?q=Valle+del+Sahuaral+1410,+Miravalle,+85090+Cdad.+Obreg%C3%B3n,+Sonora&output=embed">
+                </iframe>
+              </div>
+            </article>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
   <!-- Footer -->
   <footer id="footer" class="footer-section py-4">
-    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
-      <p class="mb-0">© <span id="currentYear"></span> RS Servicios Industriales. Todos los derechos reservados.</p>
+    <div class="container-fluid layout-wide d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0 d-flex align-items-center gap-2">
+        <img src="assets/img/logo-oficial-rs.png" alt="RS Servicios Industriales" class="footer-logo" />
+        <span>© <span id="currentYear"></span> RS Servicios Industriales. Todos los derechos reservados.</span>
+      </p>
       <p class="mb-0 small">Diseño web orientado a identidad de marca y experiencia moderna.</p>
     </div>
   </footer>
+
+  <!-- Botón flotante: Go to top -->
+  <button id="goTopBtn" class="go-top-btn" type="button" aria-label="Ir al inicio" title="Ir al inicio">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
 
   <!-- Bootstrap JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>

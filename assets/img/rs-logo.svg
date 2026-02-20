@@ -1,0 +1,10 @@
+﻿<svg width="1136" height="308" viewBox="0 0 1136 308" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1136" height="308" fill="white"/>
+  <path d="M2 307L37 0H72L36 307H2Z" fill="#F49A3A"/>
+  <path d="M46 307L81 0H255C334 0 389 35 368 122C356 172 321 198 278 214L318 307H267L233 221H111L101 307H46ZM118 182H240C287 182 315 161 323 124C331 85 306 64 259 64H125L118 182Z" fill="#5C6063"/>
+  <path d="M439 15H646C746 15 795 57 780 124H733C742 81 715 59 642 59H462C414 59 387 78 381 109C372 156 437 166 519 177C618 191 741 209 722 292C709 350 658 377 560 377H352L359 336H555C624 336 657 320 664 289C674 245 616 237 524 225C421 212 307 196 328 110C342 51 390 15 439 15Z" fill="#5C6063" transform="translate(0 -69)"/>
+  <path d="M381 73C392 18 466 -7 529 6C486 14 434 37 405 82C401 75 393 72 381 73Z" fill="#F49A3A"/>
+  <path d="M678 136H983V168H678V136Z" fill="#5C6063"/>
+  <text x="678" y="170" fill="#5C6063" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="86" letter-spacing="1">SERVICIOS</text>
+  <text x="678" y="244" fill="#5C6063" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="98" letter-spacing="1">INDUSTRIALES</text>
+</svg>

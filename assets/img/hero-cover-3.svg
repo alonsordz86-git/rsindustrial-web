@@ -1,0 +1,23 @@
+﻿<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#202020"/>
+      <stop offset="100%" stop-color="#4A4A4A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg3)"/>
+  <circle cx="1480" cy="220" r="250" fill="#FBB03B" opacity="0.22"/>
+  <circle cx="360" cy="860" r="290" fill="#F7931E" opacity="0.2"/>
+  <rect x="230" y="220" width="1480" height="650" rx="30" fill="#2D2D2D"/>
+  <rect x="340" y="300" width="450" height="260" rx="20" fill="#666666"/>
+  <rect x="360" y="325" width="410" height="42" rx="12" fill="#F7931E"/>
+  <rect x="360" y="385" width="360" height="24" rx="12" fill="#D6D6D6"/>
+  <rect x="360" y="425" width="300" height="24" rx="12" fill="#D6D6D6"/>
+  <rect x="360" y="470" width="240" height="70" rx="12" fill="#FBB03B"/>
+  <rect x="860" y="300" width="740" height="70" rx="16" fill="#F7931E"/>
+  <rect x="860" y="400" width="680" height="24" rx="12" fill="#D6D6D6"/>
+  <rect x="860" y="450" width="700" height="24" rx="12" fill="#D6D6D6"/>
+  <rect x="860" y="500" width="620" height="24" rx="12" fill="#D6D6D6"/>
+  <rect x="860" y="580" width="300" height="160" rx="18" fill="#FBB03B"/>
+  <rect x="1190" y="580" width="370" height="160" rx="18" fill="#666666"/>
+</svg>
